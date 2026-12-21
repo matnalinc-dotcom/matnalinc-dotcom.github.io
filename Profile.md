@@ -30,7 +30,7 @@
 ## Security Labs & Coursework
 
 - **[Integrity Checking in Linux](https://kluaykai.github.io/Integrity-checking)** — Verifying file integrity and detecting tampering using SHA-256 hashing (`sha256sum`)
-- **[Key-Clustering](https://kluaykai.github.io/Least-privilege)** — Analysis of least privilege principles based on CISSP Glossary and NIST CSRC
+- **[Key-Clustering]((https://matnalinc-dotcom.github.io/Key-Clustering))** — Key clustering occurs when two different keys produce the same ciphertext from the same message. It is undesirable because more than one key may decrypt the protected content, increasing the chance of finding a key that reveals the message.
 - **[Steganography](https://kluaykai.github.io/Steg)** — Concealing information within digital image media
 
 ---
