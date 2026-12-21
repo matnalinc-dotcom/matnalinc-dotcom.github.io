@@ -1,6 +1,6 @@
 # Integrity Checking in Linux
 
-> **:** [Masnalin Chotwattanasakul](https://github.com/matnalinc-dotco))  
+> **:** [Masnalin Chotwattanasakul](https://github.com/matnalinc-dotcom)  
 > **Student ID:** 6730200685
 
 ## ขั้นตอนการทดลอง
