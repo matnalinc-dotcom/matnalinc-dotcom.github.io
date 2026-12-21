@@ -3,4 +3,4 @@
 **Name:** Masnalin Chotwattnasakul  
 **Student ID:** [6730200685]  
 
-![Merry X'mas and Happy New Year 2027 Card](.MerryChristMasx.png)
+![Merry X'mas and Happy New Year 2027 Card](MerryChristMasx.png)
