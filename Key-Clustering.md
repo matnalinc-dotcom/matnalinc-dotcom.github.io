@@ -1,6 +1,6 @@
 
 
-# [Matnalinc-dotcom](https://matnalinc-dotcom.github.io/Profile))
+# [Matnalinc-dotcom](https://matnalinc-dotcom.github.io/Profile)
 
 # Key Clustering
 
